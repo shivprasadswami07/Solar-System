@@ -1,0 +1,172 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background-image: url(stars.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+#main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#neptune {
+  position: relative;
+  height: 900px;
+  width: 900px;
+  border-radius: 50%;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation-name: planet-rotate;
+  animation-duration: 5s;
+  animation-iteration-count:infinite;
+  animation-timing-function:linear;
+}
+
+
+@keyframes planet-rotate{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.neptune {
+  position: absolute;
+  left: 120px;
+  top: 50px;
+}
+
+#uranus {
+  position: relative;
+  height: 800px;
+  width: 800px;
+  border-radius: 50%;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uranus {
+  position: absolute;
+  left: -34px;
+}
+#saturn {
+  position: relative;
+  height: 700px;
+  width: 700px;
+  border-radius: 50%;
+  border: 1px solid white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.saturn {
+  position: absolute;
+  left: 400px;
+  top: -40px;
+}
+#jupiter {
+  position: relative;
+  height: 600px;
+  width: 600px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jupiter {
+  position: absolute;
+  bottom: -40px;
+}
+
+#mars {
+  position: relative;
+  height: 500px;
+  width: 500px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mars {
+  position: absolute;
+  left: 460;
+}
+
+#earth {
+  position: relative;
+  height: 400px;
+  width: 400px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.earth {
+  position: absolute;
+  left: 100;
+  top: -20px;
+}
+
+#venu {
+  position: relative;
+  height: 330px;
+  width: 330px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.venus {
+  position: absolute;
+  left: 80px;
+  right: -190px;
+}
+
+#mercury {
+  position: relative;
+  height: 250px;
+  width: 250px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mercury {
+  position: absolute;
+  bottom: 28px;
+}
+#sun {
+  position: relative;
+  height: 140px;
+  width: 140px;
+  border: 1px solid white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sun {
+  position: absolute;
+}
